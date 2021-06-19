@@ -1,1 +1,1 @@
-Cuurently I don't Hvae any Ideas
+Cuurently I don't Have any Ideas
